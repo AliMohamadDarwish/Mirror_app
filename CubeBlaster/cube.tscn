@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4x8g5v5w5d6e"]
+
+[ext_resource type="Script" path="res://cube.gd" id="1_abcde"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12345"]
+size = Vector2(64, 64)
+
+[node name="Cube" type="Area2D"]
+script = ExtResource("1_abcde")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_12345")
